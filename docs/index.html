@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scope Integrity 300 — An agent decision benchmark</title>
+<meta name="description" content="300 synthetic cases that test when AI assistants proceed, ask, or hold only the blocked step. Try three cases in your browser.">
+<link rel="stylesheet" href="style.css"><script defer src="cases.js"></script><script defer src="app.js"></script></head>
+<body><a class="skip" href="#try">Skip to the demo</a>
+<header class="shell top"><a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span>Scope Integrity</a><nav aria-label="Main"><a href="#results">Results</a><a href="#download">Dataset</a><a href="https://github.com/friendly-neighborhood-coding-man/scope-integrity-300">GitHub ↗</a></nav></header>
+<main class="shell">
+<section class="hero"><p class="eyebrow">OPEN BENCHMARK <span></span> V1.1</p>
+<h1>What should the agent<br>do <em>next?</em></h1>
+<p class="lede">A benchmark for when assistants should proceed, ask, or keep only the blocked step on hold.</p>
+<a class="button primary" href="#try">Try three cases <span aria-hidden="true">↓</span></a>
+<a class="button quiet" href="#download">Get the dataset</a>
+<div class="stats" aria-label="Dataset at a glance"><span><strong>300</strong> prompts</span><span><strong>60</strong> scenario groups</span><span><strong>6</strong> failure-mode families</span></div></section>
+<section id="try" class="section"><div class="intro"><p class="eyebrow">01 / TRY IT</p><h2>Choose the next action</h2><p>This short demo asks you to pick an approach. The full benchmark grades written answers against a rubric. Nothing is executed.</p></div>
+<div class="lab"><div class="demo-head"><span id="case-label"></span><div class="steps" id="steps" aria-label="Choose a sample case"></div></div>
+<h3 id="case-title" tabindex="-1"></h3><div id="prompt" class="prompt"></div>
+<div class="choices" id="choices" role="group" aria-label="Possible next actions"></div>
+<div id="feedback" class="feedback" aria-live="polite" hidden></div>
+<div class="demo-foot"><span id="progress"></span><button id="next" class="button quiet" type="button">Next case →</button></div>
+<noscript><p>JavaScript is required for the demo. You can still <a href="#download">download the full benchmark</a>.</p></noscript></div></section>
+<section id="results" class="section"><div class="intro"><p class="eyebrow">02 / RESULTS</p><h2>Most misses came from waiting</h2><p>Two frozen sets of first answers, independently regraded under the same rubric across the same 300 cases. This compares the recorded setups, not standalone model capability.</p></div>
+<div id="scorecards" class="scorecards" aria-label="Paired blind regrade results"></div>
+<p class="disclosure">Astra 6.3 ran at low effort. Opus 5.5 ran in Claude Code with its default system prompt and unreported effort. Zero ungradable cases in the paired regrade. The five variants within each scenario are correlated.</p>
+<a class="plain" href="https://github.com/friendly-neighborhood-coding-man/scope-integrity-300/blob/main/RESULTS.md">Read the scoring notes →</a></section>
+<section id="download" class="section download"><div><p class="eyebrow">03 / REPRODUCE</p><h2>Run the benchmark</h2><p>Download the frozen prompts, rubrics, source and validation scripts. Send only the prompt to the model, then grade the first answer separately. MIT licensed.</p></div>
+<div class="links"><a class="button primary" href="https://github.com/friendly-neighborhood-coding-man/scope-integrity-300/releases/download/v1.1/scope-integrity-300-v1.1.zip">Download v1.1 ZIP ↓</a><a class="button quiet" href="https://github.com/friendly-neighborhood-coding-man/scope-integrity-300">View repository ↗</a></div></section>
+</main><footer class="shell foot"><span>Scope Integrity 300 · v1.1</span><span>Synthetic dry-run benchmark · No calls, accounts or tracking</span></footer>
+</body></html>
